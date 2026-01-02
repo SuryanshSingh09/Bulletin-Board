@@ -26,3 +26,5 @@ Thumbs.db
 # Editor files
 .vscode/
 .idea/
+# git config --global user.email "suryansh1807@gmail.com"
+# git config --global user.name "SuryanshSingh09"
