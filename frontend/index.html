@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+  </head>
+  <body>
+    <!-- Decorative SVG overlays for subtle page accents -->
+    <div aria-hidden="true" class="page-decorations" style="position:fixed; inset:0; pointer-events:none; z-index:0">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <filter id="softBlur"><feGaussianBlur stdDeviation="40"/></filter>
+        </defs>
+      </svg>
+
+      <!-- top-left organic shape -->
+      <svg viewBox="0 0 600 600" style="position:absolute; left:-8%; top:-12%; width:40vmin; height:auto; opacity:0.18; filter:url(#softBlur); transform:translateZ(0);">
+        <path fill="url(#g1)" d="M421.6,315.7Q386,381.4,318.7,405.8Q251.4,430.2,188.9,401.7Q126.4,373.2,93.8,311.6Q61.1,250,98.4,197.8Q135.7,145.6,194,118.3Q252.3,91,308.3,109.6Q364.3,128.2,422.8,156.3Q481.3,184.4,441.4,252.3Q401.5,320.2,421.6,315.7Z"/>
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1">
+            <stop offset="0%" stop-color="rgba(34,211,238,0.18)" />
+            <stop offset="100%" stop-color="rgba(139,92,246,0.18)" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <!-- bottom-right organic shape -->
+      <svg viewBox="0 0 600 600" style="position:absolute; right:-8%; bottom:-12%; width:40vmin; height:auto; opacity:0.12; filter:url(#softBlur); transform:translateZ(0);">
+        <path fill="url(#g2)" d="M421.6,315.7Q386,381.4,318.7,405.8Q251.4,430.2,188.9,401.7Q126.4,373.2,93.8,311.6Q61.1,250,98.4,197.8Q135.7,145.6,194,118.3Q252.3,91,308.3,109.6Q364.3,128.2,422.8,156.3Q481.3,184.4,441.4,252.3Q401.5,320.2,421.6,315.7Z"/>
+        <defs>
+          <linearGradient id="g2" x1="0" x2="1">
+            <stop offset="0%" stop-color="rgba(250,204,21,0.12)" />
+            <stop offset="100%" stop-color="rgba(236,72,153,0.12)" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
